@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Наше место — кофейня в Гродно</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- ШАПКА -->
+    <header class="header">
+
+    <a href="#home" class="logo">НАШЕ МЕСТО
+        <small class="demo-label">Неофициальный демонстрационный сайт</small>
+    </a>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">
+        <span></span><span></span>
+    </button>
+
+    <div class="nav-shade" aria-hidden="true"></div>
+    <nav class="navigation" id="navigation" aria-label="Основная навигация">
+        <a href="#home">Главная</a>
+        <a href="#menu">Меню</a>
+        <a href="#team">Команда</a>
+        <a href="#contacts">Контакты</a>
+        <div class="nav-extra">
+            <a href="https://www.instagram.com/nashe_mesto_coffeeshop/?hl=ru" target="_blank" rel="noopener">Instagram ↗</a>
+            <p>Гродно · Ежедневно 09:00–23:00</p>
+        </div>
+    </nav>
+
+</header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">КОФЕЙНЯ В ГРОДНО</p>
+
+            <h1>Место, где<br>хочется<br><em>остаться</em></h1>
+
+            <p>
+                Здесь можно отдохнуть от городской суеты,
+                насладиться любимым напитком и просто побыть собой.
+            </p>
+
+            <a href="#menu" class="button">Посмотреть меню</a>
+        </div>
+
+        <div class="hero-image">
+            <svg class="steam" viewBox="0 0 160 200" aria-hidden="true">
+                <path pathLength="100" d="M51 200 C85 145 12 135 55 82 S38 35 29 0"/>
+                <path pathLength="100" d="M79 200 C42 155 126 114 84 76 S74 25 99 0"/>
+                <path pathLength="100" d="M107 200 C142 154 72 137 115 91 S146 38 119 0"/>
+            </svg>
+            <img src="images/hero.webp" alt="Чашка кофе с узором на молочной пенке" fetchpriority="high">
+        </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title" tabindex="0">
+        <p class="subtitle">ЧТО МЫ ГОТОВИМ</p>
+        <h2 id="menu-title">Наше меню</h2>
+        <div class="stage">
+            <button type="button" aria-label="Предыдущий напиток">←</button>
+            <button type="button" aria-label="Следующий напиток">→</button>
+            <article class="drink" data-glow="#ba6230">
+                <div class="visual">
+                    <div class="product hot" style="--surface-x: 43%; --surface-y: 41%; --steam-width: 34%">
+                        <img src="images/americano.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Американо</button></h3>
+                <p>Классический кофе с насыщенным вкусом.</p>
+            </article>
+            <article class="drink" data-glow="#d39962" hidden>
+                <div class="visual">
+                    <div class="product hot" style="--surface-x: 50%; --surface-y: 18%; --steam-width: 24%">
+                        <img src="images/latte.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Латте</button></h3>
+                <p>Нежный кофе с молоком и мягкой пенкой.</p>
+            </article>
+            <article class="drink" data-glow="#dcb88d" hidden>
+                <div class="visual">
+                    <div class="product hot" style="--surface-x: 50%; --surface-y: 25%; --steam-width: 27%">
+                        <img src="images/raf.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Раф</button></h3>
+                <p>Нежный сливочный кофейный напиток.</p>
+            </article>
+            <article class="drink" data-glow="#aab947" hidden>
+                <div class="visual">
+                    <div class="product">
+                        <img src="images/lemonade.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Лимонады</button></h3>
+                <p>Освежающие напитки для хорошего настроения.</p>
+            </article>
+            <article class="drink" data-glow="#db8526" hidden>
+                <div class="visual">
+                    <div class="product hot" style="--surface-x: 42%; --surface-y: 36%; --steam-width: 32%">
+                        <img src="images/tea.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Чай</button></h3>
+                <p>Напиток для спокойного отдыха.</p>
+            </article>
+            <article class="drink" data-glow="#b95842" hidden>
+                <div class="visual">
+                    <div class="product hot" style="--surface-x: 43%; --surface-y: 26%; --steam-width: 28%">
+                        <img src="images/cocoa.webp" alt="" draggable="false" decoding="async">
+                    </div>
+                </div>
+                <h3><button class="drink-title" type="button" aria-haspopup="dialog">Какао</button></h3>
+                <p>Тёплый и нежный напиток.</p>
+            </article>
+        </div>
+        <p class="catalog-hint">Нажмите, чтобы посмотреть ассортимент</p>
+        <output aria-live="polite">01 / 06</output>
+    </section>
+
+<!-- КОМАНДА -->
+<section class="team" id="team" aria-labelledby="team-title">
+    <p class="subtitle">НАША КОМАНДА</p>
+    <h2 id="team-title">Люди, которые<br> <em>создают уют</em></h2>
+    <p class="team-note">Демонстрационные материалы. Фотографии созданы с помощью ИИ, персонажи и их истории вымышлены.</p>
+
+    <div class="portraits">
+        <button type="button" class="portrait" aria-pressed="false">
+            <img src="images/team/anna.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="">
+            <span class="portrait-caption">
+                <span class="portrait-role">01 &nbsp; / &nbsp; Бариста</span>
+                <span class="portrait-name">Анна</span>
+                <span class="portrait-bio">Рисует молоком на кофе. Любимый узор — веточка папоротника.</span>
+            </span>
+        </button>
+        <button type="button" class="portrait" aria-pressed="false">
+            <img src="images/team/milana.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="">
+            <span class="portrait-caption">
+                <span class="portrait-role">02 &nbsp; / &nbsp; Бариста</span>
+                <span class="portrait-name">Милана</span>
+                <span class="portrait-bio">Собирает плейлисты для утренних смен и любит разговоры за чашкой латте.</span>
+            </span>
+        </button>
+        <button type="button" class="portrait" aria-pressed="false">
+            <img src="images/team/misha.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="">
+            <span class="portrait-caption">
+                <span class="portrait-role">03 &nbsp; / &nbsp; Бариста</span>
+                <span class="portrait-name">Миша</span>
+                <span class="portrait-bio">Пробует разные способы заваривания и первым зовёт команду на дегустацию.</span>
+            </span>
+        </button>
+    </div>
+
+    <div class="team-story">
+        <img src="images/team/group.jpg" width="1536" height="1024" loading="lazy" decoding="async"
+             alt="Анна и Миша смеются вместе с Миланой, пока она рисует молоком на кофе">
+        <div>
+            <p class="subtitle">ЗА СТОЙКОЙ</p>
+            <h3>Одна смена<br><em>на троих</em></h3>
+            <p>Милана ставит первую песню, Миша настраивает помол, а Анна взбивает молоко. Пока за окном просыпается город, у стойки уже спорят, чей сегодня выбор музыки.</p>
+        </div>
+    </div>
+</section>
+<footer class="visit" id="contacts">
+    <div class="visit-layout">
+        <div class="reveal">
+            <p class="subtitle">ВАШЕ МЕСТО В ГОРОДЕ</p>
+            <h2>Хорошие моменты<br><em>начинаются здесь</em></h2>
+            <p class="visit-intro">Загляните на чашку любимого кофе, отдохните от городской суеты и почувствуйте атмосферу нашего места.</p>
+            <div class="details">
+                <div>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Где нас найти</h3>
+                    <p>Беларусь, Гродно,<br>улица Дарвина, 24</p>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l-3 3"/></svg>
+                    <h3>Часы работы</h3>
+                    <p>Ежедневно с 09:00 до 23:00</p>
+                    <small>В праздничные дни график может меняться.</small>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="18" cy="6" r=".7"/></svg>
+                    <h3>Наш Instagram</h3>
+                    <a href="https://www.instagram.com/nashe_mesto_coffeeshop/?hl=ru" target="_blank" rel="noopener">@nashe_<wbr>mesto_<wbr>coffeeshop</a>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4q0-2 2-2h4l2 6-3 2q2 4 6 6l2-3 6 2v4q0 2-2 2A17 17 0 0 1 3 4Z"/></svg>
+                    <h3>Связаться с нами</h3>
+                    <a href="tel:+375292889353">+375 29 288-93-53</a>
+                    <a href="tel:+375333577701">+375 33 357-77-01</a>
+                </div>
+            </div>
+        </div>
+        <div class="location reveal">
+            <div class="map-frame">
+                <iframe title="Кофейня «Наше место» на Яндекс Картах, Гродно, Дарвина, 24"
+                loading="lazy" allowfullscreen
+                src="https://yandex.ru/map-widget/v1/?ol=biz&amp;oid=220935939054&amp;z=17"></iframe>
+            </div>
+            <a href="https://yandex.by/maps/org/nashe_mesto/220935939054/" target="_blank" rel="noopener">Яндекс Карты</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Наше+место+Гродно+Дарвина+24" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+    </div>
+    <div class="farewell">
+        <strong class="brand-sign">НАШЕ<br>МЕСТО</strong>
+        <p>До встречи за чашкой кофе</p>
+        <small>Это демонстрационный проект. Он не является официальным сайтом кофейни «Наше место».</small>
+        <a href="#top" aria-label="Вернуться наверх">↑</a>
+    </div>
+</footer>
+
+<dialog id="catalog" aria-labelledby="catalog-title">
+    <button class="catalog-close" type="button" aria-label="Закрыть каталог">×</button>
+    <h2 id="catalog-title">Напитки</h2>
+    <div class="categories" role="group" aria-label="Категории напитков"></div>
+    <div class="catalog-content" aria-live="polite"></div>
+</dialog>
+<script src="menu-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
